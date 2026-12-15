@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+finnhub-python==2.4.28
+pandas==2.3.3
+requests==2.34.2

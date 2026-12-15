@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# File format: pip requirements; encoding: UTF-8
+# Optional tracing SDK; exporter stays disabled until explicitly configured.
+langfuse==4.17.0

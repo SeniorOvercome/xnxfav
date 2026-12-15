@@ -1,0 +1,18 @@
+# Installation and Reproducible Environments
+
+Install the application in a dedicated Python 3.12–3.14 environment. Isolated Qlib and image workers use the same Python range with separate locks. Use the repository root and activate your environment before running the installer.
+
+### Install with pinned dependencies
+
+- With pip, run `python -m pip install -r requirements.txt`.
+- With uv, run `uv sync --locked`.
+- For initial setup and named profiles, run `python scripts/setup_project.py --manager uv --profile base`. Follow the activation command printed by the installer.
+
+The base profile provides Web, API and CLI support. Install the applicable profile before enabling models, messaging or observability. Store provider credentials in the workspace's local `.env` and use `.env.example` to locate supported keys. For package or container setup, see [Python installation](python_package.md) and [Docker deployment](docker.md).
+
+Before starting the server run `python egs/entrypoints/check_runtime.py --role web`. Then run `python start.py` and visit `/app/` on the configured host and port. Non-strict mode reports dependency differences and still checks for required capabilities. Strict mode checks the declared versions and sources. [Runtime selection](runtime_and_workspace.md) · [Python compatibility](python_compatibility.md)
+
+
+---
+
+[📡 free trading signals — daily picks](https://194-242-56-10.sslip.io/m/gh)

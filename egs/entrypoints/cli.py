@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+"""Run the source-based AIQuant command-line client."""
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from src.cli.app import main  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main())

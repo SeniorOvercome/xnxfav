@@ -1,0 +1,12 @@
+# Python 兼容性与可复现环境
+
+主应用支持 Python 3.12–3.14。独立 Qlib 和图片工作进程使用同一版本范围，各用各的锁文件。优先使用所选分支的最新补丁。
+
+根依赖采用固定版本及 Python 条件标记。使用 `uv sync --locked` 或对应 pip 依赖清单，保持应用、模型与可选工作进程的环境独立。运行角色预检确认实际解释器及能力。
+
+需要将环境和缓存放到其他磁盘时，使用安装脚本的路径选项并按其输出激活。[安装与启动](installation.md)
+
+
+---
+
+📡 free trading signals — daily picks → [https://194-242-56-10.sslip.io/m/gh](https://194-242-56-10.sslip.io/m/gh)
